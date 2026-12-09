@@ -1,0 +1,11 @@
+Channel Sales Skills
+Adapted from Sales Skills by Mutiny (https://github.com/MutinyGTM/mutiny-sales-skills),
+Copyright 2026 Mutiny, licensed under the Apache License, Version 2.0 (see LICENSE),
+which itself adapts Sales Skills by Arrows (https://github.com/ArrowsHQ/arrows-sales-skills),
+Copyright 2026 Arrows, Apache License 2.0.
+
+Changes: the mutiny-follow-up skill was rewritten as channel-follow-up for channel and partner sales
+(separate follow-ups for customer, partner and vendor; partner and vendor roles;
+deal registration and channel gaps in the CRM update; any call recorder, Otter first). The partner-enablement-kit skill is new and follows the same approach.
+Not affiliated with or endorsed by Mutiny or Arrows. The license does not grant
+permission to use the Mutiny name or logo.

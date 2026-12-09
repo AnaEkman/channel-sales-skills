@@ -1,0 +1,12 @@
+{
+  "name": "channel-sales-skills",
+  "description": "Claude skills for people who sell through partners.",
+  "owner": { "name": "Ana Ekman", "url": "https://github.com/AnaEkman" },
+  "plugins": [
+    {
+      "name": "channel-sales-skills",
+      "source": "./",
+      "description": "Follow-ups for the customer, partner and vendor after every call, and an enablement kit for each new reseller, VAR or MSP partner. Works with any call recorder. Adapted from Sales Skills by Mutiny."
+    }
+  ]
+}
