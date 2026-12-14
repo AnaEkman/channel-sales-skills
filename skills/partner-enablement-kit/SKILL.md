@@ -18,7 +18,8 @@ No customer-facing one-pager. Nothing goes to the partner until the seller appro
 
 - **The partner's name**, and the call. Look in the recorder they use (Otter, Gong, Fathom, Fireflies, Granola, Zoom or Meet notes). No recorder: ask for the transcript or notes in one line.
 - **The deck**, if one was presented. Ask for it if it isn't attached or in the project.
-- **Product facts.** Read `references/product-facts.md` beside this skill. It holds what earlier kits already verified. Start from it, and don't research again what it already settles unless its date is older than 6 months.
+- **Channel profile.** If `partner-rules.md` is in the project, read this partner's section: who owns the customer, who delivers, never-share list, cleared claims. Its rules override this skill's defaults. Read `channel-voice.md` for the email.
+- **Product facts.** Read `product-facts.md` from the project if channel setup saved one there; otherwise `references/product-facts.md` beside this skill. It holds what earlier kits already verified. Start from it, and don't research again what it already settles unless its date is older than 6 months.
 - **Any outside research** the seller pastes in (ChatGPT, Gemini, a colleague's doc). Treat it as leads to check, never as fact.
 
 Ask only for what you can't find. One question at a time.

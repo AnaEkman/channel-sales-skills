@@ -1,9 +1,22 @@
 {
   "name": "channel-sales-skills",
   "displayName": "Channel Sales Skills",
-  "version": "0.1.0",
-  "description": "Sales skills for people who sell through partners: follow-ups for the customer, partner and vendor after every call, and an enablement kit (cheat sheet plus email) for each new reseller, VAR or MSP partner. Works with any call recorder (Otter, Gong, Fathom, Fireflies, Granola) or a pasted transcript. Adapted from Sales Skills by Mutiny.",
-  "author": { "name": "Ana Ekman" },
+  "version": "0.2.0",
+  "description": "Sales skills for people who sell through partners: follow-ups for the customer, partner and vendor after every call, finished replies on threads where all three are copied, and an enablement kit (cheat sheet plus email) for each new reseller, VAR or MSP partner. Works with any call recorder (Otter, Gong, Fathom, Fireflies, Granola) or a pasted transcript. Adapted from Sales Skills by Mutiny.",
+  "author": {
+    "name": "Ana Ekman"
+  },
   "license": "Apache-2.0",
-  "keywords": ["channel sales", "partner sales", "co-sell", "deal registration", "partner enablement", "follow-up email", "reseller", "MSP", "VAR"]
+  "keywords": [
+    "channel sales",
+    "partner sales",
+    "co-sell",
+    "deal registration",
+    "partner enablement",
+    "follow-up email",
+    "reseller",
+    "MSP",
+    "VAR",
+    "email reply"
+  ]
 }

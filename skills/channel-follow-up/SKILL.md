@@ -72,6 +72,12 @@ If you can't tell which company someone belongs to, say so in one line, put them
   - MDF, events or campaigns that came up
   - Who on the vendor side is engaged, and who isn't yet
 - **What came before.** If someone already promised or sent something, build on it. Don't repeat it. Today's next steps replace older ones. Check whether the partner or the vendor already sent a recap.
+- **Channel profile files**, if they're in the project (built by channel setup):
+  - `channel-voice.md`: the section for each audience you're writing to, `## On a shared thread`, `## Phrases that are mine`, `## Never`.
+  - `partner-rules.md`: the section for this partner. Its "Owns the customer", "Never share" and "Partner-signed outreach" lines override the defaults in this skill.
+  - `channel-sales-process.md`: `## Pipeline stages`, for stage moves.
+  - `channel-how-i-work.md`: `## What I do on my best partner deals` and `## My rules`.
+  - No profile? Do the job anyway, and say once at the end: "Want me to learn your partners and your voice first? Say 'Build my channel profile'."
 - **The CRM deal.** Match it by company and attendee emails. Read the stage, amount, close date, next step, the partner fields and every field the call could answer. Note the exact field names and allowed values.
 
 ## Step 4: Draft the follow-ups
@@ -82,7 +88,7 @@ Draft only the emails this call calls for. Don't add a vendor email to a call th
 
 Write as the seller. In order of preference:
 
-1. **A voice skill or voice file they have installed** (for example a `voice.md` in the project, or a writing-style skill). Read it and follow it.
+1. **`channel-voice.md`**, or a voice skill they have installed (for example a writing-style skill). Read it and follow it.
 2. **5 to 10 emails they recently sent**, read from their mailbox.
 3. **Neither.** Write short and plain, and tell them the tone is a first guess.
 
